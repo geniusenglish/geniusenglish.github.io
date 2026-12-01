@@ -1645,6 +1645,21 @@ const books = [
 =========================== */
 
 {
+    id:"thesun",
+    level:2,
+    ar:"2.2",
+    quiz:"127561 EN",
+    wordCount:341,
+    title:"The Sun",
+    series:"Science Vocabulary Readers",
+    category:"Nonfiction",
+    image:"../images/ar2/ar2_thesun.jpg",
+    audio:"../audio/books/ar2/ar2_thesun.mp3",
+    author:"Justin McCory Martin",
+    summary: `Learn about the Sun's features, solar activity, eclipses, and its importance to life on Earth.
+태양의 특징과 활동, 일식 현상, 지구 생명체에게 태양이 중요한 이유를 알아보는 논픽션입니다.`
+},
+{
     id:"awesomeamphibians",
     level:2,
     ar:"2.6",
