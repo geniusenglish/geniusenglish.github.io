@@ -5,6 +5,8 @@
 const notices = [
 
     
+
+
 {
     id: "notice_261207",
     date: "2026.12.07",
@@ -15,6 +17,27 @@ const notices = [
     link: "notice/notice_261207.html"
 },
 
+
+
+{
+    id: "notice_261204",
+    date: "2026.12.04",
+    category: "학원소식",
+    title: "12월 SR Test 기간 안내",
+    description:
+        "12월 SR Test는 12월 28일(월)부터 12월 30일(수)까지 진행됩니다.",
+    link: "notice/notice_261204.html"
+},
+
+{
+    id: "notice_261203",
+    date: "2026.12.03",
+    category: "학원소식",
+    title: "연말·신정 휴원 안내",
+    description:
+        "12월 31일(목)부터 1월 3일(일)까지 휴원하며, 1월 4일(월)부터 정상 수업을 진행합니다.",
+    link: "notice/notice_261203.html"
+},
     {
         id: "notice_261117",
         date: "2026.11.17",
