@@ -4,6 +4,17 @@
 
 const notices = [
 
+    
+{
+    id: "notice_261207",
+    date: "2026.12.07",
+    category: "수업안내",
+    title: "겨울방학 영어 글쓰기 특강 안내",
+    description:
+        "미국인 원어민 선생님과 함께하는 7단계 Writing Process! 주제별 글쓰기와 영어 발표까지 경험하는 겨울방학 특강입니다.",
+    link: "notice/notice_261207.html"
+},
+
     {
         id: "notice_261117",
         date: "2026.11.17",
