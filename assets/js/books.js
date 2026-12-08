@@ -2825,6 +2825,25 @@ const books = [
     author:"Jeff Bauer",
     summary: `Learn how a caterpillar transforms into a beautiful butterfly through its life cycle.
 애벌레가 성장 과정을 거쳐 아름다운 나비로 변하는 과정을 알아보는 논픽션입니다.`
+},
+
+/* ===========================
+   AR 4
+=========================== */
+{
+    id:"wolverinevstasmaniandevil",
+    level:4,
+    ar:"4.0",
+    quiz:"157297 EN",
+    wordCount:1584,
+    title:"Who Would Win? Wolverine vs. Tasmanian Devil",
+    series:"Who Would Win?",
+    category:"Nonfiction",
+    image:"../images/ar4/ar4_wolverinevstasmaniandevil.jpg",
+    audio:"../audio/books/ar4/ar4_wolverinevstasmaniandevil.mp3",
+    author:"Jerry Pallotta",
+    summary: `Compare the speed, strength, and ferocity of two powerful mammals: the wolverine and the Tasmanian devil.
+울버린과 태즈메이니아데블의 속도와 힘, 사나운 특징을 사진과 다양한 사실을 통해 비교해 보는 논픽션입니다.`
 }
 
 
