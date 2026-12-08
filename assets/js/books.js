@@ -2839,8 +2839,8 @@ const books = [
     title:"Who Would Win? Wolverine vs. Tasmanian Devil",
     series:"Who Would Win?",
     category:"Nonfiction",
-    image:"../images/ar4/ar4_wolverinevstasmaniandevil.jpg",
-    audio:"../audio/books/ar4/ar4_wolverinevstasmaniandevil.mp3",
+    image:"../images/ar4/ar4_www157297.jpg",
+    audio:"../audio/books/ar4/ar4_www157297.mp3",
     author:"Jerry Pallotta",
     summary: `Compare the speed, strength, and ferocity of two powerful mammals: the wolverine and the Tasmanian devil.
 울버린과 태즈메이니아데블의 속도와 힘, 사나운 특징을 사진과 다양한 사실을 통해 비교해 보는 논픽션입니다.`
