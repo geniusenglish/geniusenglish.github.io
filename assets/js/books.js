@@ -2844,6 +2844,36 @@ const books = [
     author:"Jerry Pallotta",
     summary: `Compare the speed, strength, and ferocity of two powerful mammals: the wolverine and the Tasmanian devil.
 울버린과 태즈메이니아데블의 속도와 힘, 사나운 특징을 사진과 다양한 사실을 통해 비교해 보는 논픽션입니다.`
+},
+{
+    id:"Who Would Win? Ultimate Ocean Rumble",
+    level:4,
+    ar:"4.0",
+    quiz:"176801 EN",
+    wordCount:2729,
+    title:"Who Would Win? Ultimate Ocean Rumble",
+    series:"Who Would Win?",
+    category:"Nonfiction",
+    image:"../images/ar4/ar4_www176801.jpg",
+    audio:"../audio/books/ar4/ar4_www176801.mp3",
+    author:"Jerry Pallotta",
+    summary: `Learn about sixteen sea creatures, their unique traits, and survival techniques.
+16종의 바다 생물들이 지닌 독특한 특징과 생존 전략을 알아보는 논픽션입니다.`
+},
+{
+    id:"Helen Keller",
+    level:4,
+    ar:"4.0",
+    quiz:"187867 EN",
+    wordCount:1185,
+    title:"Helen Keller",
+    series:"National Geographic Kids",
+    category:"Nonfiction",
+    image:"../images/ar4/ar4_www187867.jpg",
+    audio:"../audio/books/ar4/ar4_www187867.mp3",
+    author:"Kitson Jazynka",
+    summary: `Learn how Helen Keller overcame challenges and inspired the world with her achievements.
+어린 시절 시각과 청각을 잃었지만, 선생님의 도움으로 읽기와 쓰기를 배우고 세상에 희망과 영감을 준 헬렌 켈러의 삶을 알아보는 논픽션입니다.`
 }
 
 
